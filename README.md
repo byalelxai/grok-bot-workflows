@@ -1,6 +1,6 @@
 # Grok Bot Workflows
 
-A collection of reusable [Grok Bot](https://grok.com/) skills for everyday operator work: finding people to help, drafting messages, researching what people actually say, and keeping a knowledge base up to date.
+A collection of reusable [Grok Bot](https://grok.com/) skills for everyday operator work: finding people to help, drafting messages, following up on promises, distributing content, watching a beat on X, saving bookmarks, making lead-magnet PDFs and decks, researching what people actually say, and keeping a knowledge base up to date.
 
 These skills were written from real bot workflows, then generalized. They are meant to be copied into your own Grok Bot (or any agent that can follow a `SKILL.md`) and filled in with your private configuration.
 
@@ -30,6 +30,12 @@ Hard rules that apply to every skill in this collection:
 | [nightly-github-sync](nightly-github-sync/) | At the end of the day, write new facts and decisions into the right GitHub knowledge repos. |
 | [site-to-design-reference](site-to-design-reference/) | Turn a reference website (recording, screenshot, or URL) into a reusable design brief, then build an inspired — not copied — page. |
 | [last30days-research](last30days-research/) | Research what people actually said about a topic in the last 30 days, using the open-source `last30days` skill, and write a short brief. |
+| [follow-up-commitments](follow-up-commitments/) | Sweep inboxes and meeting notes for promises, keep a tracker, and leave reply drafts. Never send on its own. |
+| [content-distribution](content-distribution/) | Adapt one idea into platform-specific drafts, follow a style guide and topic log, and publish only after approval. |
+| [trend-radar](trend-radar/) | Scan X on a schedule for news, launches, and early-momentum posts, then send a ranked list with a draft reaction. |
+| [bookmarks](bookmarks/) | Save X bookmarks and other URLs into one tagged library, skip duplicates, and report what was added. |
+| [lead-magnet](lead-magnet/) | Turn a thread or short document into a multi-page A4 PDF playbook in a reference visual style. |
+| [pitch-decks](pitch-decks/) | Critique or build a pitch or advertising deck from sourced evidence, then revise from feedback. |
 
 ## License
 
