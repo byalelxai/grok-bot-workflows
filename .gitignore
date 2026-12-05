@@ -1,0 +1,11 @@
+# Secrets and local config — never commit these
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+secrets/
+*.token
+handled.json
+.DS_Store
